@@ -266,11 +266,11 @@ const styles = StyleSheet.create({
   },
   heroSection: {
     alignItems: 'center',
-    paddingTop: 80,
-    paddingBottom: 14,
+    paddingTop: 56,
+    paddingBottom: 6,
   },
   logoContainer: {
-    marginBottom: 16,
+    marginBottom: 8,
   },
   logoImage: {
     width: 180,
@@ -278,7 +278,7 @@ const styles = StyleSheet.create({
   },
   formSection: {
     paddingHorizontal: 24,
-    marginTop: -8,
+    marginTop: -18,
   },
   welcomeText: {
     fontSize: 22,
@@ -289,7 +289,7 @@ const styles = StyleSheet.create({
   subtitle: {
     fontSize: 14,
     color: Colors.textTertiary,
-    marginBottom: 24,
+    marginBottom: 16,
   },
   forgotRow: {
     alignSelf: 'flex-end',
@@ -327,7 +327,7 @@ const styles = StyleSheet.create({
   },
   switchRow: {
     alignItems: 'center',
-    marginTop: 16,
+    marginTop: 12,
     marginBottom: 8,
   },
   switchText: {
@@ -341,7 +341,7 @@ const styles = StyleSheet.create({
   dividerRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginVertical: 24,
+    marginVertical: 18,
   },
   dividerLine: {
     flex: 1,
