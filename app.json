@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "RentEase UI Design",
+    "slug": "rentease-ui",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/rentease-logo-transparent.png",
+    "scheme": "rork-app",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/rentease-logo-transparent.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.rork.rentease-ui"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/rentease-logo-transparent.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "app.rork.rentease_ui"
+    },
+    "web": {
+      "favicon": "./assets/images/rentease-logo-transparent.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://rork.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

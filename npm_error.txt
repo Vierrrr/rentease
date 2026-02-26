@@ -1,0 +1,71 @@
+﻿node.exe : npm error 
+code ERESOLVE
+At C:\Program Files\nod
+ejs\npm.ps1:29 char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (npm error cod   
+ e ERESOLVE:String)    
+ [], RemoteExcepti    
+on
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+npm error ERESOLVE 
+unable to resolve 
+dependency tree
+npm error
+npm error While 
+resolving: 
+rentease@1.0.0
+npm error Found: 
+react@19.2.4
+npm error 
+node_modules/react
+npm error   
+react@"^19.0.0" from 
+the root project
+npm error
+npm error Could not 
+resolve dependency:
+npm error peer 
+react@"^16.5.1 || 
+^17.0.0 || ^18.0.0" 
+from lucide-react-nativ
+e@0.474.0
+npm error node_modules/
+lucide-react-native
+npm error   lucide-reac
+t-native@"^0.474.0" 
+from the root project
+npm error
+npm error Fix the 
+upstream dependency 
+conflict, or retry
+npm error this command 
+with --force or 
+--legacy-peer-deps
+npm error to accept an 
+incorrect (and 
+potentially broken) 
+dependency resolution.
+npm error
+npm error
+npm error For a full 
+report see:
+npm error C:\Users\mari
+a\AppData\Local\npm-cac
+he\_logs\2026-02-26T15_
+08_08_594Z-eresolve-rep
+ort.txt
+npm error A complete 
+log of this run can be 
+found in: C:\Users\mari
+a\AppData\Local\npm-cac
+he\_logs\2026-02-26T15_
+08_08_594Z-debug-0.log
